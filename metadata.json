@@ -1,0 +1,6 @@
+{
+  "name": "Teddy Bestie World",
+  "description": "An interactive, multi-layered heartwarming digital experience and gift for your best friend featuring cute animated teddies, memory gardens, heartfelt letters, night constellations, and a grand surprise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
